@@ -167,8 +167,8 @@ The system provides 4 types of analytical charts:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/pcb-defect-detection.git
-cd pcb-defect-detection
+git clone https://github.com/yourusername/PCB-Defect-Detection.git
+cd PCB-Defect-Detection
 ```
 
 ### Step 2: Create Virtual Environment (Recommended)
