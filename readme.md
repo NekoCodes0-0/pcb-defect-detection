@@ -67,14 +67,14 @@ The global PCB market is projected to reach **$89.7 billion by 2028**, with bill
 ### Real-World Impact
 
 **Case Study Examples:**
-- 🏭 **Consumer Electronics**: A single defective PCB in a smartphone can cost $150-300 in warranty replacement
-- 🏥 **Medical Devices**: PCB failures in critical equipment can endanger patient lives
-- 🚗 **Automotive**: Defective automotive PCBs led to millions of vehicle recalls in recent years
-- ✈️ **Aerospace**: A single PCB defect can ground aircraft, costing airlines $10,000+ per hour
+-  **Consumer Electronics**: A single defective PCB in a smartphone can cost $150-300 in warranty replacement
+-  **Medical Devices**: PCB failures in critical equipment can endanger patient lives
+-  **Automotive**: Defective automotive PCBs led to millions of vehicle recalls in recent years
+-  **Aerospace**: A single PCB defect can ground aircraft, costing airlines $10,000+ per hour
 
 ---
 
-## 📊 Statistical Impact
+##  Statistical Impact
 
 ### Industry Statistics
 
@@ -89,17 +89,17 @@ The global PCB market is projected to reach **$89.7 billion by 2028**, with bill
 
 ### Economic Impact
 
-- 💰 **$260 billion**: Annual global cost of electronic product failures
-- 📈 **30-40%**: Reduction in quality control costs with AI inspection
-- ⚡ **15-20x**: Faster inspection throughput with automated systems
-- 🎯 **99%+**: Achievable detection accuracy with deep learning models
+-  **$260 billion**: Annual global cost of electronic product failures
+-  **30-40%**: Reduction in quality control costs with AI inspection
+-  **15-20x**: Faster inspection throughput with automated systems
+-  **99%+**: Achievable detection accuracy with deep learning models
 
 ### Manufacturing Efficiency
 
-- ⏱️ **90% reduction** in inspection time
-- 📊 **50% decrease** in false rejections (good boards marked as defective)
-- 🔄 **Real-time feedback** enabling immediate process corrections
-- 📉 **60% reduction** in warranty claims and returns
+-  **90% reduction** in inspection time
+-  **50% decrease** in false rejections (good boards marked as defective)
+-  **Real-time feedback** enabling immediate process corrections
+-  **60% reduction** in warranty claims and returns
 
 ---
 
@@ -107,31 +107,31 @@ The global PCB market is projected to reach **$89.7 billion by 2028**, with bill
 
 ### Core Capabilities
 
-- 🖼️ **Multi-Image Batch Processing**: Upload and analyze multiple PCB images simultaneously
-- 🎯 **Real-time Detection**: Instant defect detection with bounding boxes and confidence scores
-- 📊 **Comprehensive Analytics**: Detailed metrics and visualizations across all processed images
-- 🎨 **Color-Coded Classification**: Each defect type has a unique color for easy identification
-- 📈 **Statistical Analysis**: Mean, min, max confidence scores and standard deviation
-- 📋 **Detailed Reporting**: Exportable detection tables with all defect information
+-  **Multi-Image Batch Processing**: Upload and analyze multiple PCB images simultaneously
+-  **Real-time Detection**: Instant defect detection with bounding boxes and confidence scores
+-  **Comprehensive Analytics**: Detailed metrics and visualizations across all processed images
+-  **Color-Coded Classification**: Each defect type has a unique color for easy identification
+-  **Statistical Analysis**: Mean, min, max confidence scores and standard deviation
+-  **Detailed Reporting**: Exportable detection tables with all defect information
 
 ### User Interface
 
-- 🎨 **Modern Web Interface**: Clean, professional Streamlit-based UI
-- 📱 **Responsive Design**: Works on desktop and tablet devices
-- ⚙️ **Configurable Threshold**: Adjust confidence threshold for detection sensitivity
-- 🔄 **Interactive Charts**: 4 different visualization types for data analysis
-- 💾 **Model Flexibility**: Easy model upload and switching
+-  **Modern Web Interface**: Clean, professional Streamlit-based UI
+-  **Responsive Design**: Works on desktop and tablet devices
+-  **Configurable Threshold**: Adjust confidence threshold for detection sensitivity
+-  **Interactive Charts**: 4 different visualization types for data analysis
+-  **Model Flexibility**: Easy model upload and switching
 
 ### Technical Features
 
-- 🚀 **YOLOv26n Architecture**: State-of-the-art object detection model
-- ⚡ **GPU Acceleration**: Fast inference with CUDA support
-- 🔧 **Easy Integration**: Simple Python-based deployment
-- 📦 **Lightweight**: Optimized for production environments
+-  **YOLOv26n Architecture**: State-of-the-art object detection model
+-  **GPU Acceleration**: Fast inference with CUDA support
+-  **Easy Integration**: Simple Python-based deployment
+-  **Lightweight**: Optimized for production environments
 
 ---
 
-## 🎬 Demo
+##  Demo
 
 ### Sample Detection Output
 
